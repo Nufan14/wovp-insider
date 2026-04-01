@@ -1,1 +1,9 @@
-
+{
+  "AFM": {
+    "START": {
+      "name": "Bienvenue au Manoir",
+      "media": "badge_thing.mp4",
+      "display_time": 4000
+    }
+  }
+}
